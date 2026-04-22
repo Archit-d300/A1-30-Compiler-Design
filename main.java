@@ -6,9 +6,11 @@ public class main {
 
         Scanner sc = new Scanner(System.in);
 
+        System.out.println("Enter number of lines of code:");
         int n = sc.nextInt();
         sc.nextLine();
-
+        
+        System.out.println("Enter the code:");
         List<String> code = new ArrayList<>();
         for (int i = 0; i < n; i++) {
             code.add(sc.nextLine());
